@@ -1,374 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kratispremium.com - Your Travel Shop For The World</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-</head>
-<body class="bg-[#f5f7fb]">
-<header class="bg-[#0a1931] sticky top-0 z-50 h-[70px] flex items-center">
-<div class="max-w-[1400px] mx-auto px-6 w-full flex justify-between items-center">
-<div class="flex items-center gap-3"><img src="real removed background.png" class="h-10 bg-white rounded-lg p-1"><span class="text-white font-black text-[20px]">KRATIS PREMIUM <span class="text-[#ffb700]">TRAVEL</span></span>
-<nav class="hidden lg:flex gap-7 text-white text-[14px] font-semibold ml-10">
-<a onclick="showPage('home')" class="hover:text-[#ffb700] cursor-pointer">Home</a>
-<a onclick="showPage('flights')" class="hover:text-[#ffb700] cursor-pointer text-[#ffb700]">Flights</a>
-<a onclick="showPage('hotels')" class="hover:text-[#ffb700] cursor-pointer">Hotels</a>
-<a onclick="showPage('packages')" class="hover:text-[#ffb700] cursor-pointer">Packages</a>
-<a onclick="showPage('tours')" class="hover:text-[#ffb700] cursor-pointer">Tours</a>
-<a onclick="showPage('visa')" class="hover:text-[#ffb700] cursor-pointer">Visa</a>
-<a onclick="showPage('manage')" class="hover:text-[#ffb700] cursor-pointer">Manage Booking</a>
-</nav></div>
-<div class="flex gap-4 items-center"><span class="text-white text-[13px]">EN</span><button onclick="openAuth('client')" class="bg-[#ffb700] text-black font-black text-[13px] px-5 py-2.5 rounded-full">Get Started</button>
-<button onclick="openAuth('agent')" class="bg-white text-black font-black text-[13px] px-5 py-2.5 rounded-full">Agent Register</button>
-<button id="loginBtn" onclick="openAuth('client')" class="text-white font-bold text-[13px] px-2">Log in</button></div>
-</div>
-</header>
-
-<!-- HOME PAGE - YOUR CURRENT HOMEPAGE -->
-<div id="home-page">
-<section class="bg-[#0a1931] pt-[80px] pb-[140px]"><div class="max-w-[1400px] mx-auto px-6"><p class="text-[#7fb0ff] text-[12px] font-black tracking-[3px]">YOUR TRAVEL SHOP FOR THE WORLD</p><h1 class="text-white text-[48px] md:text-[60px] font-black leading-[0.9] mt-4">One shop,<br>Multiple deals</h1><p class="text-[#b0c4de] text-[16px] mt-5">Trusted by 2M+ travellers. Flexible ways to pay on every booking.</p><div class="flex flex-wrap gap-3 mt-8"><span class="border border-white/20 bg-white/10 text-white text-[12px] px-4 py-2 rounded-full"><i class="fa-solid fa-users mr-2"></i>2M+ travellers</span><span class="border border-white/20 bg-white/10 text-white text-[12px] px-4 py-2 rounded-full"><i class="fa-solid fa-headset mr-2"></i>24/7 support</span><span class="border border-white/20 bg-white/10 text-white text-[12px] px-4 py-2 rounded-full"><i class="fa-solid fa-plane mr-2"></i>IATA certified</span><span class="border border-white/20 bg-white/10 text-white text-[12px] px-4 py-2 rounded-full"><i class="fa-solid fa-credit-card mr-2"></i>Flexible payment</span></div></div></section>
-<div class="max-w-[1400px] mx-auto px-6 -mt-[90px] relative z-20"><div class="bg-white rounded-[20px] shadow-[0_25px_70px_rgba(0,0,0,0.25)] p-6"><div class="flex gap-2 pb-5 border-b overflow-auto"><button onclick="showPage('flights')" class="bg-[#0a1931] text-white px-5 py-2.5 rounded-full text-[13px] font-bold"><i class="fa-solid fa-plane"></i> Flights</button><button onclick="showPage('hotels')" class="bg-gray-100 px-5 py-2.5 rounded-full text-[13px]"><i class="fa-solid fa-bed"></i> Hotels</button><button onclick="showPage('packages')" class="bg-gray-100 px-5 py-2.5 rounded-full text-[13px]"><i class="fa-solid fa-suitcase"></i> Packages</button><button onclick="showPage('tours')" class="bg-gray-100 px-5 py-2.5 rounded-full text-[13px]"><i class="fa-solid fa-map"></i> Tours</button><button onclick="showPage('visa')" class="bg-gray-100 px-5 py-2.5 rounded-full text-[13px]"><i class="fa-solid fa-passport"></i> Visa</button></div><div class="flex gap-2 mt-5"><button class="bg-[#0a1931] text-white px-6 py-2 rounded-full text-[13px] font-black">Round trip</button><button class="border px-6 py-2 rounded-full text-[13px]">One way</button><button class="border px-6 py-2 rounded-full text-[13px]">Multi-city</button></div><div class="grid lg:grid-cols-[1.2fr_1.2fr_0.9fr_0.9fr_1.1fr_auto] gap-3 mt-5"><div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">FROM</div><div class="text-[15px] font-bold mt-1">City or airport</div></div><div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">TO</div><div class="text-[15px] font-bold mt-1">City or airport</div></div><div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">DEPARTURE</div><div class="text-[14px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div><div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">RETURN</div><div class="text-[14px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div><div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">TRAVELLERS</div><div class="text-[14px] font-bold mt-1"><i class="fa-solid fa-user"></i> 1 Adult Economy</div></div><button class="bg-[#0e59e0] text-white font-black px-8 rounded-xl text-[15px] h-[64px] self-end">Search Flights</button></div></div></div>
-<section class="max-w-[1400px] mx-auto px-6 mt-14 bg-white rounded-[20px] p-8"><div class="flex justify-between"><h2 class="text-[26px] font-black text-[#0a1931]">Top Hotel Destinations</h2><a class="text-[#0e59e0] text-[14px] font-black">View all destinations →</a></div><div class="grid grid-cols-2 md:grid-cols-6 gap-5 mt-7"><div class="rounded-2xl overflow-hidden relative h-[230px]"><img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div><div class="absolute bottom-0 p-4 text-white"><div class="text-[10px] font-bold bg-white/20 px-2 py-1 rounded-full inline">844+ HOTELS</div><div class="font-black text-[16px] mt-2">London</div></div></div><div class="rounded-2xl overflow-hidden relative h-[230px]"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div><div class="absolute bottom-0 p-4 text-white"><div class="text-[10px] font-bold bg-white/20 px-2 py-1 rounded-full inline">388+ HOTELS</div><div class="font-black text-[16px] mt-2">Dubai</div></div></div><div class="rounded-2xl overflow-hidden relative h-[230px]"><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div><div class="absolute bottom-0 p-4 text-white"><div class="text-[10px] font-bold bg-white/20 px-2 py-1 rounded-full inline">380+ HOTELS</div><div class="font-black text-[16px] mt-2">New York</div></div></div><div class="rounded-2xl overflow-hidden relative h-[230px]"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div><div class="absolute bottom-0 p-4 text-white"><div class="text-[10px] font-bold bg-white/20 px-2 py-1 rounded-full inline">678+ HOTELS</div><div class="font-black text-[16px] mt-2">Guangzhou</div></div></div><div class="rounded-2xl overflow-hidden relative h-[230px]"><img src="https://images.unsplash.com/photo-1580060868581-7db2df2ed33e?w=600" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div><div class="absolute bottom-0 p-4 text-white"><div class="text-[10px] font-bold bg-white/20 px-2 py-1 rounded-full inline">88+ HOTELS</div><div class="font-black text-[16px] mt-2">Johannesburg</div></div></div><div class="rounded-2xl overflow-hidden relative h-[230px]"><img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div><div class="absolute bottom-0 p-4 text-white"><div class="text-[10px] font-bold bg-white/20 px-2 py-1 rounded-full inline">110+ HOTELS</div><div class="font-black text-[16px] mt-2">Lagos</div></div></div></div></section>
-<section class="max-w-[1400px] mx-auto px-6 mt-6 bg-white rounded-[20px] p-8"><div class="flex justify-between"><div><h2 class="text-[24px] font-black text-[#0a1931]">Offers</h2><p class="text-[13px] text-gray-500">Exclusive flight deals curated for you</p></div></div><div class="grid md:grid-cols-3 gap-5 mt-7"><div class="border-2 border-gray-100 rounded-2xl p-4 flex gap-4 items-center"><img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=200&h=200&fit=crop" class="w-[90px] h-[90px] rounded-xl object-cover"><div class="flex-1"><div class="text-[11px] font-black bg-blue-50 text-blue-700 px-3 py-1 rounded-full inline">FLIGHTS • Accra → Lagos</div><div class="font-bold text-[14px] mt-2">Economy • 16d • From GHS 239</div></div><button class="bg-[#0e59e0] text-white text-[11px] px-4 py-2.5 rounded-full font-black">BOOK NOW</button></div><div class="border-2 border-gray-100 rounded-2xl p-4 flex gap-4 items-center"><img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=200&h=200&fit=crop" class="w-[90px] h-[90px] rounded-xl object-cover"><div class="flex-1"><div class="text-[11px] font-black bg-blue-50 text-blue-700 px-3 py-1 rounded-full inline">FLIGHTS • Accra → Guangzhou</div><div class="font-bold text-[14px] mt-2">Economy • From GHS 6,263</div></div><button class="bg-[#0e59e0] text-white text-[11px] px-4 py-2.5 rounded-full font-black">BOOK NOW</button></div><div class="border-2 border-gray-100 rounded-2xl p-4 flex gap-4 items-center"><img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=200&h=200&fit=crop" class="w-[90px] h-[90px] rounded-xl object-cover"><div class="flex-1"><div class="text-[11px] font-black bg-blue-50 text-blue-700 px-3 py-1 rounded-full inline">FLIGHTS • Accra → Kumasi</div><div class="font-bold text-[14px] mt-2">Africa World • From GHS 132</div></div><button class="bg-[#0e59e0] text-white text-[11px] px-4 py-2.5 rounded-full font-black">BOOK NOW</button></div></div></section>
-</div>
-
-<!-- FLIGHTS PAGE - EXACT FROM YOUR VIDEO 00:07 to 00:12 -->
-<div id="flights-page" class="hidden">
-<section class="bg-[#0a1931] pt-8 pb-24">
-<div class="max-w-[1400px] mx-auto px-6">
-<div class="text-[#7fb0ff] text-[12px]">Home > Flights</div>
-<h1 class="text-white text-[28px] font-black mt-2">Search flights</h1>
-<p class="text-[#b0c4de] text-[13px] mt-1">Compare prices across 100+ airlines</p>
-</div>
-</section>
-<div class="max-w-[1400px] mx-auto px-6 -mt-[60px] relative z-20">
-<div class="bg-white rounded-[16px] shadow-[0_20px_60px_rgba(0,0,0,0.2)] p-6">
-<div class="flex gap-2 pb-4 border-b"><button class="bg-[#0a1931] text-white px-4 py-2 rounded-full text-[13px] font-bold flex items-center gap-2"><i class="fa-solid fa-plane"></i> Flights</button><button class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-bed"></i> Hotels</button><button class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-suitcase"></i> Packages</button><button class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-map"></i> Tours</button><button class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-passport"></i> Visa</button></div>
-<div class="flex gap-2 mt-4"><button class="bg-[#0a1931] text-white px-5 py-1.5 rounded-full text-[13px] font-bold">Round trip</button><button class="border px-5 py-1.5 rounded-full text-[13px]">One way</button><button class="border px-5 py-1.5 rounded-full text-[13px]">Multi-city</button></div>
-<div class="grid lg:grid-cols-[1fr_1fr_0.8fr_0.8fr_1fr] gap-3 mt-5">
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">FROM</div><input class="w-full text-[14px] font-bold mt-1 outline-none" placeholder="City or airport"></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">TO</div><input class="w-full text-[14px] font-bold mt-1 outline-none" placeholder="City or airport"></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">DEPARTURE</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">RETURN</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">TRAVELLERS</div><div class="text-[13px] font-bold mt-1"><i class="fa-solid fa-user"></i> 1 Adult</div></div>
-</div>
-<div class="flex justify-end mt-4"><div class="flex items-center gap-3"><span class="text-[13px] text-gray-500">Economy <i class="fa-solid fa-chevron-down"></i></span><button class="bg-[#0e59e0] text-white font-black px-8 py-3 rounded-xl text-[14px]">Search flights</button></div></div>
-</div>
-</div>
-<div class="h-[300px] bg-white mt-10"></div>
-</div>
-
-<!-- HOTELS / PACKAGES / TOURS / VISA PLACEHOLDERS -->
-<div id="hotels-page" class="hidden">
-<section class="bg-[#0a1931] pt-8 pb-24">
-<div class="max-w-[1400px] mx-auto px-6">
-<div class="text-[#7fb0ff] text-[12px]">Home > Hotels</div>
-<h1 class="text-white text-[28px] font-black mt-2">Search hotels</h1>
-<p class="text-[#b0c4de] text-[13px] mt-1">Find your perfect stay from 1000+ hotels</p>
-</div>
-</section>
-<div class="max-w-[1400px] mx-auto px-6 -mt-[60px] relative z-20">
-<div class="bg-white rounded-[16px] shadow-[0_20px_60px_rgba(0,0,0,0.2)] p-6">
-<div class="flex gap-2 pb-4 border-b">
-<button onclick="showPage('flights')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-plane"></i> Flights</button>
-<button class="bg-[#0a1931] text-white px-4 py-2 rounded-full text-[13px] font-bold"><i class="fa-solid fa-bed"></i> Hotels</button>
-<button class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-suitcase"></i> Packages</button>
-<button class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-map"></i> Tours</button>
-<button class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-passport"></i> Visa</button>
-</div>
-<div class="grid lg:grid-cols-[1.5fr_0.8fr_0.8fr_1fr_auto] gap-3 mt-5">
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">DESTINATION</div><input class="w-full text-[14px] font-bold mt-1 outline-none" placeholder="City or hotel"></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">CHECK-IN</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">CHECK-OUT</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">GUESTS & ROOMS</div><div class="text-[13px] font-bold mt-1"><i class="fa-solid fa-user"></i> 2 Guests, 1 Room</div></div>
-<button class="bg-[#0e59e0] text-white font-black px-8 py-3 rounded-xl text-[14px] h-[60px] self-end">Search Hotels</button>
-</div>
-</div>
-</div>
-<div class="max-w-[1400px] mx-auto px-6 mt-10 bg-white rounded-[20px] p-8">
-<h2 class="text-[20px] font-black text-[#0a1931]">Top Hotel Destinations</h2>
-<div class="grid grid-cols-3 md:grid-cols-6 gap-4 mt-5">
-<div class="rounded-xl overflow-hidden relative h-[150px]"><img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-0 p-3 text-white font-bold text-[13px]">London • 844+ hotels</div></div>
-<div class="rounded-xl overflow-hidden relative h-[150px]"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=400" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-0 p-3 text-white font-bold text-[13px]">Dubai • 388+ hotels</div></div>
-<div class="rounded-xl overflow-hidden relative h-[150px]"><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=400" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-0 p-3 text-white font-bold text-[13px]">New York • 380+ hotels</div></div>
-<div class="rounded-xl overflow-hidden relative h-[150px]"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=400" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-0 p-3 text-white font-bold text-[13px]">Guangzhou • 678+ hotels</div></div>
-<div class="rounded-xl overflow-hidden relative h-[150px]"><img src="https://images.unsplash.com/photo-1580060868581-7db2df2ed33e?w=400" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-0 p-3 text-white font-bold text-[13px]">Johannesburg • 88+ hotels</div></div>
-<div class="rounded-xl overflow-hidden relative h-[150px]"><img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=400" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div><div class="absolute bottom-0 p-3 text-white font-bold text-[13px]">Lagos • 110+ hotels</div></div>
-</div>
-</div>
-</div>
-<div id="packages-page" class="hidden">
-<section class="bg-[#0a1931] pt-8 pb-24">
-<div class="max-w-[1400px] mx-auto px-6">
-<div class="text-[#7fb0ff] text-[12px]">Home > Packages</div>
-<h1 class="text-white text-[28px] font-black mt-2">Holiday Packages</h1>
-<p class="text-[#b0c4de] text-[13px] mt-1">Flights + Hotels + Activities - all in one booking. Save more, stress less.</p>
-</div>
-</section>
-<div class="max-w-[1400px] mx-auto px-6 -mt-[60px] relative z-20">
-<div class="bg-white rounded-[16px] shadow-[0_20px_60px_rgba(0,0,0,0.2)] p-6">
-<div class="flex gap-2 pb-4 border-b">
-<button onclick="showPage('flights')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-plane"></i> Flights</button>
-<button onclick="showPage('hotels')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-bed"></i> Hotels</button>
-<button class="bg-[#0a1931] text-white px-4 py-2 rounded-full text-[13px] font-bold"><i class="fa-solid fa-suitcase"></i> Packages</button>
-<button onclick="showPage('tours')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-map"></i> Tours</button>
-<button onclick="showPage('visa')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-passport"></i> Visa</button>
-</div>
-<div class="grid lg:grid-cols-[1fr_1fr_0.7fr_0.7fr_0.8fr_auto] gap-3 mt-5">
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">FROM</div><input class="w-full text-[14px] font-bold mt-1 outline-none" placeholder="City or airport"></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">DESTINATION CITY</div><input class="w-full text-[14px] font-bold mt-1 outline-none" placeholder="City"></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">DEPARTURE</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">RETURN</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">TRAVELLERS</div><div class="text-[13px] font-bold mt-1"><i class="fa-solid fa-user"></i> 2 Adults</div></div>
-<button class="bg-[#0e59e0] text-white font-black px-7 py-3 rounded-xl text-[13px] h-[56px] self-end">Build a package</button>
-</div>
-</div>
-</div>
-<div class="h-[250px] bg-white mt-8"></div>
-</div>
-<div id="tours-page" class="hidden">
-<section class="bg-[#0a1931] pt-8 pb-24">
-<div class="max-w-[1400px] mx-auto px-6">
-<div class="text-[#7fb0ff] text-[12px]">Home > Tours</div>
-<h1 class="text-white text-[28px] font-black mt-2">Explore Tours & Experiences</h1>
-<p class="text-[#b0c4de] text-[13px] mt-1">Discover unforgettable activities and attractions worldwide</p>
-</div>
-</section>
-<div class="max-w-[1400px] mx-auto px-6 -mt-[60px] relative z-20">
-<div class="bg-white rounded-[16px] shadow-[0_20px_60px_rgba(0,0,0,0.2)] p-6">
-<div class="flex gap-2 pb-4 border-b">
-<button onclick="showPage('flights')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-plane"></i> Flights</button>
-<button onclick="showPage('hotels')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-bed"></i> Hotels</button>
-<button onclick="showPage('packages')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-suitcase"></i> Packages</button>
-<button class="bg-[#0a1931] text-white px-4 py-2 rounded-full text-[13px] font-bold"><i class="fa-solid fa-map-location"></i> Tours</button>
-<button onclick="showPage('visa')" class="bg-gray-100 px-4 py-2 rounded-full text-[13px]"><i class="fa-solid fa-passport"></i> Visa</button>
-</div>
-<div class="grid lg:grid-cols-[1fr_1fr_0.7fr_0.7fr_0.8fr_auto] gap-3 mt-5">
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">COUNTRY</div><div class="text-[13px] text-gray-400 mt-1 flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Select a country</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">DESTINATION</div><div class="text-[13px] text-gray-400 mt-1 flex items-center gap-2"><i class="fa-solid fa-map-pin"></i> Select a destination</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">START DATE</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">END DATE</div><div class="text-[13px] text-gray-400 mt-1"><i class="fa-regular fa-calendar"></i> Select date</div></div>
-<div class="border-2 border-gray-200 rounded-xl p-4"><div class="text-[11px] font-black text-gray-400">TRAVELERS</div><div class="text-[13px] font-bold mt-1"><i class="fa-solid fa-user"></i> 1 Adult</div></div>
-<button class="bg-[#0e59e0] text-white font-black px-7 py-3 rounded-xl text-[13px] h-[56px] self-end">Search tours</button>
-</div>
-</div>
-</div>
-<div class="h-[250px] bg-white mt-8"></div>
-</div>
-<div id="visa-page" class="hidden">
-<section class="bg-[#0a1931] py-16 text-center px-6">
-<h1 class="text-white text-[32px] font-black">Visa Services</h1>
-<p class="text-[#b0c4de] text-[14px] mt-3">Study / Work / Visit — USA, Canada, UK, Australia, Finland, Norway, Sweden, New Zealand</p>
-<button onclick="showPage('home')" class="mt-6 bg-white/10 text-white px-6 py-2 rounded-full font-bold text-[13px]">Back to Home</button>
-</section>
-
-<!-- LOCKED: NO LOGIN -->
-<div id="visa-locked" class="max-w-[600px] mx-auto px-6 py-16 text-center">
-<div class="w-16 h-16 bg-[#0a1931] rounded-full mx-auto flex items-center justify-center"><i class="fa-solid fa-lock text-[#ffb700] text-[24px]"></i></div>
-<h2 class="font-black text-[24px] text-[#0a1931] mt-5">Visa page na for registered clients only</h2>
-<p class="text-[14px] text-gray-500 mt-3">Log in or create your Client Account first. After login, you go see countries, documents, fees, and apply.</p>
-<button onclick="openAuth('client')" class="mt-7 bg-[#ffb700] text-black font-black px-8 py-3.5 rounded-full text-[14px]">Get Started — Create Client Account</button>
-<p class="text-[12px] text-gray-400 mt-4">No account? Click Log in / Sign up for top — Get Started form go open.</p>
-</div>
-
-<!-- UNLOCKED: AFTER LOGIN -->
-<div id="visa-unlocked" class="hidden max-w-[1400px] mx-auto px-6 py-12">
-<div class="bg-green-50 border border-green-200 rounded-2xl p-5 flex justify-between items-center flex-wrap gap-3">
-<div><div class="font-black text-green-800 text-[15px]">Welcome, <span id="visaUserName">Client</span></div><div class="text-[12px] text-green-700">Your Visa Stage: <b>Application Fee</b> — complete am to move to Visa Fee stage</div></div>
-<button onclick="logout()" class="bg-white border px-5 py-2 rounded-full text-[12px] font-bold">Log out</button>
-</div>
-
-<h2 class="font-black text-[24px] text-[#0a1931] mt-10">Choose your country</h2>
-<div class="grid md:grid-cols-4 gap-5 mt-6" id="visaCountries"></div>
-
-<div class="bg-white rounded-[20px] shadow p-7 mt-10">
-<h3 class="font-black text-[20px] text-[#0a1931]">Your Visa Stage — Progress</h3>
-<div class="flex flex-wrap gap-2 mt-5">
-<span class="bg-[#0a1931] text-white text-[12px] font-black px-4 py-2 rounded-full">1. Application Stage</span>
-<span class="bg-[#ffb700] text-black text-[12px] font-black px-4 py-2 rounded-full">2. Visa Stage</span>
-</div>
-<div class="grid md:grid-cols-3 gap-4 mt-6 text-[13px]">
-<div class="border-2 rounded-xl p-4"><b>Documentation</b><p class="text-gray-500 mt-1">Passport, Ghana Card, Photos, Bank statement</p></div>
-<div class="border-2 rounded-xl p-4"><b>Study Permit / Fees</b><p class="text-gray-500 mt-1">Pay Visa Fee after Application Fee clear</p></div>
-<div class="border-2 rounded-xl p-4"><b>Visa Confirmation</b><p class="text-gray-500 mt-1">Successful / Unsuccessful — agent go update am</p></div>
-</div>
-<button onclick="openChat()" class="mt-6 bg-green-600 text-white font-black px-7 py-3 rounded-xl text-[13px]"><i class="fa-solid fa-comments"></i> Live Chat My Agent</button>
-<button onclick="showPage('dashboard')" class="mt-6 ml-2 bg-[#0a1931] text-white font-black px-7 py-3 rounded-xl text-[13px]">Go My Dashboard</button>
-</div>
-</div>
-</div>
-<!-- MANAGE BOOKING PAGE - EXACT FROM YOUR VIDEO -->
-<div id="manage-page" class="hidden">
-<div class="bg-[#0a1931] min-h-[500px] flex items-center">
-<div class="max-w-[1400px] mx-auto px-6 w-full grid md:grid-cols-2 gap-12 py-16">
-<div>
-<div class="text-[#ffb700] text-[11px] font-black tracking-[2px]">WAKANOW SELF SERVICE</div>
-<h1 class="text-white text-[36px] font-black mt-2 leading-tight">Manage My Booking</h1>
-<p class="text-[#b0c4de] text-[14px] mt-4 leading-relaxed">Find a trip with your booking reference and traveller surname, then view the next steps for tickets, vouchers, changes and support.</p>
-</div>
-<div class="bg-white rounded-[16px] p-7 shadow-[0_20px_60px_rgba(0,0,0,0.3)]">
-<div class="flex items-start gap-3">
-<div class="bg-blue-50 w-10 h-10 rounded-full flex items-center justify-center"><i class="fa-regular fa-file-lines text-blue-600"></i></div>
-<div><div class="font-black text-[16px] text-[#0a1931]">Find your booking</div><div class="text-[12px] text-gray-500 mt-1">Enter booking reference, surname and email to look up your booking</div></div>
-</div>
-<div class="mt-6"><label class="text-[11px] font-black text-gray-500">BOOKING REFERENCE</label><input placeholder="e.g. 260400400032" class="w-full border-2 border-gray-200 rounded-xl px-4 py-3 mt-2 text-[14px] outline-none focus:border-[#0a1931]"></div>
-<div class="mt-4"><label class="text-[11px] font-black text-gray-500">TRAVELLER SURNAME</label><input placeholder="e.g. Sikiru" class="w-full border-2 border-gray-200 rounded-xl px-4 py-3 mt-2 text-[14px] outline-none focus:border-[#0a1931]"></div>
-<div class="mt-4"><label class="text-[11px] font-black text-gray-500">TRAVELLER EMAIL</label><input placeholder="e.g. traveller@email.com" class="w-full border-2 border-gray-200 rounded-xl px-4 py-3 mt-2 text-[14px] outline-none focus:border-[#0a1931]"></div>
-<button class="w-full bg-[#ff7a00] hover:bg-orange-600 text-white font-black py-3.5 rounded-xl mt-6 text-[14px]">Search booking</button>
-</div>
-</div>
-</div>
-<div class="max-w-[900px] mx-auto px-6 py-16 text-center">
-<div class="w-12 h-12 bg-gray-100 rounded-full mx-auto flex items-center justify-center"><i class="fa-solid fa-ticket text-gray-400"></i></div>
-<h3 class="font-black text-[18px] text-[#0a1931] mt-4">Enter your booking details to begin</h3>
-<p class="text-[13px] text-gray-500 mt-2 max-w-[500px] mx-auto">Once found, the booking workspace will show change options, travel documents, payment summary and support information.</p>
-</div>
-</div>
-<section class="bg-[#0a1931] mt-0"><div class="max-w-[1400px] mx-auto px-6 py-14 grid md:grid-cols-2 gap-12"><div class="text-white"><h3 class="text-[28px] font-black">Book on the go</h3><p class="text-[14px] text-slate-300 mt-3">Get exclusive app-only deals, manage bookings, real-time updates.</p><div class="flex gap-4 mt-6"><div class="bg-white text-black px-6 py-3 rounded-xl text-[13px] font-black"><i class="fa-brands fa-apple"></i> App Store</div><div class="bg-white text-black px-6 py-3 rounded-xl text-[13px] font-black"><i class="fa-brands fa-google-play"></i> Google Play</div></div></div><div class="bg-white/[0.06] border border-white/10 rounded-[20px] p-8"><h3 class="text-white font-black text-[22px]">Never miss a deal</h3><p class="text-slate-300 text-[13px] mt-2">Get best flight and hotel deals straight to your inbox.</p><div class="flex gap-3 mt-6"><input placeholder="Enter your email" class="flex-1 rounded-full px-6 py-3.5 text-[14px] text-black bg-white outline-none"><button class="bg-[#ffb700] text-black font-black px-8 rounded-full text-[14px]">Subscribe</button></div></div></div>
-<div class="max-w-[1400px] mx-auto px-6 py-12 grid md:grid-cols-4 gap-10 border-t border-white/10"><div><div class="flex items-center gap-2"><img src="real removed background.png" class="h-8 bg-white rounded p-1"><span class="font-black text-white">KRATIS PREMIUM</span></div><p class="text-[13px] text-slate-400 mt-4">KRATIS PREMIUM TRAVEL<br>CEO Philisam Kwabena Addo<br>0558228524 / 0598456839<br>travel@kratispremium.com<br>Amasaman, Accra</p></div><div><div class="font-black text-white">Products</div><div class="mt-4 space-y-2 text-[13px] text-slate-400"><p>Flights</p><p>Hotels</p><p>Packages</p><p>Tours</p><p>Visa</p></div></div><div><div class="font-black text-white">Support</div><div class="mt-4 space-y-2 text-[13px] text-slate-400"><p>Help Centre</p><p>Contact Us</p><p>Manage Booking</p></div></div><div><div class="font-black text-white">Company</div><div class="mt-4 space-y-2 text-[13px] text-slate-400"><p>About</p><p>Blog</p><p>Refer</p></div></div></div>
-<div class="max-w-[1400px] mx-auto px-6 py-6 border-t border-white/10 text-[11px] text-slate-500">© 2026 Kratis Premium - CEO 0558228524 - No Pay Small Small</div>
-</section>
-<!-- DASHBOARD PAGE -->
-<div id="dashboard-page" class="hidden max-w-[1200px] mx-auto px-6 py-10">
-<button onclick="showPage('home')" class="text-[12px] font-bold text-gray-500">← Back to Home</button>
-<div id="dashContent" class="mt-6"></div>
-</div>
-
-<!-- AUTH MODAL -->
-<div id="authModal" class="hidden fixed inset-0 bg-black/70 z-[100] flex items-center justify-center p-4">
-<div class="bg-white w-full max-w-[560px] rounded-[20px] max-h-[92vh] overflow-y-auto p-7">
-<div class="flex justify-between items-center"><h3 id="authTitle" class="font-black text-[20px] text-[#0a1931]">Client Get Started</h3><button onclick="closeAuth()" class="text-2xl font-black">×</button></div>
-
-<!-- CLIENT FORM -->
-<form id="clientForm" onsubmit="submitClient(event)" class="grid grid-cols-2 gap-3 mt-5">
-<input required id="cName" placeholder="Full Name" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<input required id="cAge" type="number" placeholder="Age" class="border-2 rounded-xl px-4 py-3">
-<select id="cMarital" class="border-2 rounded-xl px-4 py-3"><option>Single</option><option>Married</option><option>Divorced</option></select>
-<input required id="cAddress" placeholder="Residential Address" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<input required id="cGhana" placeholder="Ghana Card Number" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<input required id="cContact" placeholder="Phone / Email" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<select id="cInterest" onchange="interestChange()" class="border-2 rounded-xl px-4 py-3 col-span-2"><option>Study</option><option>Work</option><option>Visit</option><option>Other</option></select>
-<select id="cLevel" class="border-2 rounded-xl px-4 py-3"><option>Undergraduate</option><option>Masters</option><option>Other</option></select>
-<select id="cCountry" class="border-2 rounded-xl px-4 py-3"></select>
-<button class="col-span-2 bg-[#ffb700] text-black font-black py-3.5 rounded-xl mt-2">Create My Account → Dashboard</button>
-</form>
-
-<!-- AGENT FORM -->
-<form id="agentForm" onsubmit="submitAgent(event)" class="hidden grid-cols-2 gap-3 mt-5">
-<input required id="aName" placeholder="Full Name" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<input required id="aAge" type="number" placeholder="Age" class="border-2 rounded-xl px-4 py-3">
-<select id="aMarital" class="border-2 rounded-xl px-4 py-3"><option>Single</option><option>Married</option><option>Divorced</option></select>
-<input required id="aAddress" placeholder="Residential Address" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<input required id="aGhana" placeholder="Ghana Card Number" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<input required id="aEdu" placeholder="Educational Qualification" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<label class="col-span-2 border-2 border-dashed rounded-xl px-4 py-3 text-[13px] font-bold text-gray-500">Proof of Previous Work (upload)<input id="aProof" type="file" class="block mt-2 text-[12px]"></label>
-<input required id="aContact" placeholder="Phone / Email" class="border-2 rounded-xl px-4 py-3 col-span-2">
-<button class="col-span-2 bg-[#0a1931] text-white font-black py-3.5 rounded-xl mt-2">Register as Agent → Dashboard</button>
-</form>
-<p id="authMsg" class="text-[13px] font-bold text-green-700 mt-4"></p>
-</div>
-</div>
- <button onclick="openChat()" class="fixed bottom-5 right-5 z-[90] bg-green-600 text-white w-14 h-14 rounded-full shadow-2xl text-[22px]"><i class="fa-solid fa-comments"></i></button>
-<div id="chatBox" class="hidden fixed bottom-24 right-5 z-[95] w-[340px] max-w-[92vw] bg-white rounded-[20px] shadow-2xl overflow-hidden">
-<div class="bg-[#0a1931] text-white p-4 flex justify-between items-center"><b>Live Chat — Kratis Premium</b><button onclick="openChat()" class="text-xl font-black">×</button></div>
-<div id="chatMsgs" class="h-[280px] overflow-y-auto p-4 space-y-3 bg-[#f5f7fb] text-[13px]"></div>
-<div class="flex gap-2 p-3 border-t"><input id="chatInput" placeholder="Type message..." class="flex-1 border-2 rounded-full px-4 py-2.5 text-[13px]" onkeydown="if(event.key==='Enter')sendChat()"><button onclick="sendChat()" class="bg-[#ffb700] text-black font-black px-5 rounded-full text-[13px]">Send</button></div>
-</div> 
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KRATIS PREMIUM - Visa Application</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}body{margin:0;background:#f0f4f8;color:#12233f}
+header{background:#0a2a5e;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+header b{font-size:20px;letter-spacing:1px}header b span{color:#f5b301}
+button,.btn{background:#0a2a5e;color:#fff;border:0;padding:12px 16px;border-radius:10px;cursor:pointer;width:100%;font-weight:bold}
+button.gold{background:#f5b301;color:#111}.card{background:#fff;border-radius:16px;padding:18px;margin:14px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+input,select,textarea{width:100%;padding:12px;margin:7px 0;border:1px solid #cbd5e1;border-radius:10px}
+label{font-size:13px;font-weight:bold}.row{display:flex;gap:10px}.row>*{flex:1}.hidden{display:none!important}
+.badge{background:#e0f2fe;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block}
+.badge.green{background:#dcfce7}.badge.gold{background:#fef9c3}.flex{display:flex;justify-content:space-between;align-items:center}
+.stat{background:#0a2a5e;color:#fff;border-radius:14px;padding:14px;text-align:center;flex:1}.stat b{font-size:24px;display:block}
+.stat small{opacity:.8}.topnav{display:flex;gap:8px;overflow:auto;padding:0 14px}.topnav button{width:auto;white-space:nowrap;padding:9px 12px;background:#e2e8f0;color:#111}
+.topnav button.active{background:#0a2a5e;color:#fff}.chatbox{height:180px;overflow:auto;background:#f8fafc;border-radius:10px;padding:10px;border:1px solid #e2e8f0}
+.msg{background:#e0e7ff;padding:8px 10px;border-radius:10px;margin:6px 0;font-size:14px}.msg.me{background:#fef3c7;text-align:right}
+.progress{height:10px;background:#e2e8f0;border-radius:20px;overflow:hidden}.progress i{display:block;height:100%;background:#22c55e}
+.step{border-left:4px solid #0a2a5e;padding:8px 12px;margin:8px 0;background:#f8fafc;border-radius:0 10px 10px 0}
+small.muted{color:#64748b}
+</style></head><body>
+<header><b>KRATIS <span>PREMIUM</span></b><span id="topUser" style="font-size:13px"></span></header>
+<div id="app"></div>
 <script>
-const STUDY_COUNTRIES=["USA","Canada","Australia","New Zealand","UK","Finland","Norway","Sweden"];
-function $(id){return document.getElementById(id)}
-function showPage(page){
-['home','flights','hotels','packages','tours','visa','manage','dashboard'].forEach(p=>$(p+'-page').classList.add('hidden'));
-$(page+'-page').classList.remove('hidden');
-if(page==='visa') checkVisaAccess();
-if(page==='dashboard') renderDashboard();
-window.scrollTo(0,0);
-}
-function openAuth(role){
-$('authModal').classList.remove('hidden');
-$('clientForm').classList.toggle('hidden',role!=='client');
-$('clientForm').classList.toggle('grid',role==='client');
-$('agentForm').classList.toggle('hidden',role!=='agent');
-$('agentForm').classList.toggle('grid',role==='agent');
-$('authTitle').innerText=role==='client'?'Client Get Started':'Agent Registration';
-interestChange();
-}
-function closeAuth(){$('authModal').classList.add('hidden')}
-function interestChange(){
-let i=$('cInterest').value, c=$('cCountry');
-if(i==='Work'){c.innerHTML='<option>Canada</option>';$('cLevel').style.display='none';}
-else{c.innerHTML=STUDY_COUNTRIES.map(x=>`<option>${x}</option>`).join('');$('cLevel').style.display=i==='Study'?'block':'none';}
-}
-function genID(p){return p+'-'+new Date().getFullYear()+'-'+Math.floor(1000+Math.random()*9000)}
-function submitClient(e){
-e.preventDefault();
-let u={role:'client',id:genID('KP-CL'),name:$('cName').value,age:$('cAge').value,marital:$('cMarital').value,address:$('cAddress').value,ghana:$('cGhana').value,contact:$('cContact').value,interest:$('cInterest').value,level:$('cLevel').value,country:$('cCountry').value,status:'Application Fee',stage:'Application Stage'};
-localStorage.setItem('kratis_user',JSON.stringify(u));
-let all=JSON.parse(localStorage.getItem('kratis_clients')||'[]');all.push(u);localStorage.setItem('kratis_clients',JSON.stringify(all));
-closeAuth();updateLoginBtn();showPage('dashboard');
-}
-function submitAgent(e){
-e.preventDefault();
-let u={role:'agent',id:genID('KP-AG'),name:$('aName').value,age:$('aAge').value,marital:$('aMarital').value,address:$('aAddress').value,ghana:$('aGhana').value,edu:$('aEdu').value,contact:$('aContact').value};
-localStorage.setItem('kratis_user',JSON.stringify(u));
-closeAuth();updateLoginBtn();showPage('dashboard');
-}
-function checkVisaAccess(){
-let u=JSON.parse(localStorage.getItem('kratis_user')||'null');
-if(!u){$('visa-locked').classList.remove('hidden');$('visa-unlocked').classList.add('hidden');return;}
-$('visa-locked').classList.add('hidden');$('visa-unlocked').classList.remove('hidden');
-$('visaUserName').innerText=u.name;
-}
-function renderDashboard(){
-let u=JSON.parse(localStorage.getItem('kratis_user')||'null');
-if(!u){$('dashContent').innerHTML='<div class="bg-white rounded-2xl shadow p-10 text-center font-black">Log in first</div>';return;}
-if(u.role==='client'){
-$('dashContent').innerHTML=`
-<div class="bg-[#0a1931] text-white rounded-[20px] p-7"><div class="text-[12px] text-[#ffb700] font-black">MY ACCOUNT + DASHBOARD</div><h2 class="text-[26px] font-black mt-2">${u.name}</h2><div class="text-[13px] text-[#b0c4de]">${u.id} • ${u.interest} • ${u.country}</div></div>
-<div class="grid md:grid-cols-3 gap-5 mt-6">
-<div class="bg-white rounded-2xl shadow p-6"><div class="text-[12px] font-black text-gray-400">CLIENT STATUS</div><div class="font-black text-[18px] text-[#0e59e0] mt-2">${u.status}</div><div class="text-[12px] text-gray-500 mt-2">${u.stage}</div></div>
-<div class="bg-white rounded-2xl shadow p-6"><div class="text-[12px] font-black text-gray-400">MY AGENT</div><div class="font-bold mt-2">Awaiting Agent Assignment</div><button class="mt-3 bg-gray-100 px-4 py-2 rounded-full text-[12px] font-bold">Chat / Call</button></div>
-<div class="bg-white rounded-2xl shadow p-6"><div class="text-[12px] font-black text-gray-400">MY APPOINTMENT</div><button onclick="alert('Appointment: select date & time, make payment first')" class="mt-3 bg-[#ffb700] text-black px-5 py-2 rounded-full text-[12px] font-black">Book Appointment</button></div>
-</div>
-<div class="bg-white rounded-2xl shadow p-6 mt-6"><b>Visa Stage</b><div class="text-[13px] text-gray-500 mt-2">Documentation → Study Permit / Fees → Visa Confirmation</div><button onclick="showPage('visa')" class="mt-4 bg-[#0a1931] text-white px-6 py-2.5 rounded-full text-[12px] font-black">Open Visa Stage</button></div>`;
-}else{
-let clients=JSON.parse(localStorage.getItem('kratis_clients')||'[]');
-$('dashContent').innerHTML=`
-<div class="bg-[#0a1931] text-white rounded-[20px] p-7"><div class="text-[12px] text-[#ffb700] font-black">AGENT DASHBOARD</div><h2 class="text-[26px] font-black mt-2">${u.name}</h2><div class="text-[13px] text-[#b0c4de]">${u.id}</div></div>
-<div class="grid md:grid-cols-3 gap-5 mt-6">
-<div class="bg-white rounded-2xl shadow p-6"><div class="text-[12px] font-black text-gray-400">TOTAL CLIENTS</div><div class="text-[28px] font-black">${clients.length}</div></div>
-<div class="bg-white rounded-2xl shadow p-6"><div class="text-[12px] font-black text-gray-400">COMPLETED CLIENTS</div><div class="text-[28px] font-black">${clients.filter(c=>c.status==='Success').length}</div></div>
-<div class="bg-white rounded-2xl shadow p-6"><div class="text-[12px] font-black text-gray-400">CONTACT CEO</div><button class="mt-2 bg-[#ffb700] px-4 py-2 rounded-full text-[12px] font-black">Chat / Call CEO</button></div>
-</div>
-<div class="bg-white rounded-2xl shadow p-6 mt-6"><b>My Clients</b>${clients.map(c=>`<div class="flex justify-between border-t py-3 mt-2"><span><b>${c.name}</b> • ${c.id} • ${c.country}</span><span class="font-bold text-[#0e59e0]">${c.status}</span></div>`).join('')||'<p class="text-gray-400 text-[13px] mt-3">No clients yet</p>'}</div>
-<div class="bg-white rounded-2xl shadow p-6 mt-6"><b>Agent Payment Method</b><div class="grid md:grid-cols-4 gap-3 mt-4"><input placeholder="Bank Account" class="border-2 rounded-xl px-3 py-2.5"><input placeholder="MTN MoMo" class="border-2 rounded-xl px-3 py-2.5"><input placeholder="AirtelTigo" class="border-2 rounded-xl px-3 py-2.5"><input placeholder="Vodafone Cash" class="border-2 rounded-xl px-3 py-2.5"></div></div>`;
-}
-}
-function updateLoginBtn(){
-let u=JSON.parse(localStorage.getItem('kratis_user')||'null');
-$('loginBtn').innerText=u?('Hi, '+u.name.split(' ')[0]+' — Dashboard'):'Log in';
-$('loginBtn').onclick=()=>u?showPage('dashboard'):openAuth('client');
-}
-function logout(){localStorage.removeItem('kratis_user');updateLoginBtn();showPage('home');}
-function renderCountries(){$('visaCountries').innerHTML=STUDY_COUNTRIES.map(n=>`<div class="bg-white rounded-2xl shadow p-6"><div class="font-black text-[18px]">${n}</div><button onclick="showPage('dashboard')" class="mt-4 bg-[#ffb700] text-black text-[12px] font-black px-5 py-2 rounded-full">Continue in Dashboard</button></div>`).join('');}
-function applyVisa(){showPage('dashboard');}
-function openChat(){$('chatBox').classList.toggle('hidden');renderChat();}
-function renderChat(){
-let u=JSON.parse(localStorage.getItem('kratis_user')||'null');
-let msgs=JSON.parse(localStorage.getItem('kratis_chat')||'[]');
-$('chatMsgs').innerHTML=msgs.map(m=>`<div class="${m.from===u?.id?'bg-[#0a1931] text-white ml-8':'bg-white mr-8'} rounded-2xl p-3 shadow"><b class="text-[11px]">${m.name}</b><br>${m.text}</div>`).join('')||'<div class="bg-white rounded-2xl p-3">Hello! Welcome to Kratis Premium Live Chat. How can we help you today?</div>';
-$('chatMsgs').scrollTop=9999;
-}
-function sendChat(){
-let u=JSON.parse(localStorage.getItem('kratis_user')||'null');
-if(!u){alert('Log in / Get Started first before chat');openAuth('client');return;}
-let t=$('chatInput').value.trim();if(!t)return;
-let msgs=JSON.parse(localStorage.getItem('kratis_chat')||'[]');
-msgs.push({from:u.id,name:u.name,text:t,time:Date.now()});
-msgs.push({from:'agent',name:'Kratis Agent',text:'Thank you '+u.name.split(' ')[0]+'! We receive your message. Your agent go reply you soon.',time:Date.now()});
-localStorage.setItem('kratis_chat',JSON.stringify(msgs));
-$('chatInput').value='';renderChat();
-}  
-updateLoginBtn();renderCountries();
-</script>
+let DB=JSON.parse(localStorage.getItem('kratisDB')||'null')||{users:[{name:'Philisam - CEO',email:'ceo@kratis.com',pass:'Kratis123',role:'CEO',id:'CEO-001'}],clients:[{id:'KP-CL-1001',name:'Ama Mensah',email:'ama@test.com',age:22,marital:'Single',address:'Accra',ghanaCard:'GHA-123456',interest:'Study',level:'Undergraduate',country:'Canada',status:'Waiting for Visa Confirmation',agentId:'KP-AG-2001',stageApp:'Application Fees: Paid | Admission Letter: Received',stageVisa:'Documentation: Done',appointments:[{date:'2026-12-10',time:'10:00',paid:true}]}],agents:[{id:'KP-AG-2001',name:'Kwame Boateng',email:'kwame@test.com',age:28,marital:'Single',address:'Kumasi',ghanaCard:'GHA-999',qualification:'BSc',contact:'+233200000000',approved:true,payment:{bank:'123456',mtn:'0240000000'}}],chats:[],notifications:[{to:'KP-CL-1001',text:'Agent assigned: Kwame Boateng',time:'Today'}]};
+function save(){localStorage.setItem('kratisDB',JSON.stringify(DB))}
+let current=JSON.parse(localStorage.getItem('kratisUser')||'null');
+function setUser(u){current=u;localStorage.setItem('kratisUser',JSON.stringify(u));render()}
+function logout(){current=null;localStorage.removeItem('kratisUser');render()}
+function show(html){document.getElementById('app').innerHTML=html;document.getElementById('topUser').innerHTML=current?current.name+' | '+current.id+' <a href="#" onclick="logout();return false" style="color:#f5b301">Logout</a>':''}
+function home(){show(`<div class="card" style="text-align:center"><h1>Study • Work • Visit Visa<br><span style="color:#0a2a5e">KRATIS PREMIUM</span></h1><p>Your trusted visa application partner in Ghana. USA, Canada, UK, Australia, New Zealand, Finland, Norway, Sweden.</p><button class="gold" onclick="getStarted()">GET STARTED - I am a Client</button><br><br><button onclick="showLogin()">LOGIN - I have an account</button><br><br><button onclick="agentRegister()" style="background:#fff;color:#0a2a5e;border:1px solid #0a2a5e">BECOME AN AGENT</button><p><small class="muted">Demo CEO: ceo@kratis.com / Kratis123</small></p></div><div class="card"><h3>How it works</h3><p>1. Sign Up & Get Your Client ID / Agent ID<br>2. Get Assigned an Agent<br>3. Application Stage → Visa Stage → Success</p></div>`)}
+function showLogin(){show(`<div class="card"><h2>Login</h2><label>Email</label><input id="le" placeholder="email"><label>Password</label><input id="lp" type="password" placeholder="password"><button onclick="doLogin()">Login</button><p><a href="#" onclick="home();return false">Back Home</a> | <a href="#" onclick="getStarted();return false">New Client? Get Started</a> | <a href="#" onclick="agentRegister();return false">New Agent? Register</a></p></div>`)}
+function doLogin(){let u=DB.users.find(x=>x.email==document.getElementById('le').value&&x.pass==document.getElementById('lp').value);if(!u)return alert('Wrong email or password');setUser(u)}
+function getStarted(){show(`<div class="card"><h2>Client - Get Started Form</h2><label>Full Name</label><input id="cname"><label>Email</label><input id="cemail"><label>Password</label><input id="cpass" type="password"><label>Age</label><input id="cage" type="number"><label>Marital Status</label><select id="cmarital"><option>Single</option><option>Married</option><option>Divorced</option><option>Widowed</option></select><label>Residential Address</label><input id="caddr"><label>Ghana Card Number</label><input id="cghana"><label>Contact Details (Phone)</label><input id="cphone"><label>Interest</label><select id="cinterest" onchange="interestChange()"><option>Study</option><option>Work</option><option>Visit</option><option>Other</option></select><div id="studyBox"><label>Study Level</label><select id="clevel"><option>Undergraduate</option><option>Masters</option><option>Other</option></select><label>Country</label><select id="ccountry"><option>USA</option><option>Canada</option><option>Australia</option><option>New Zealand</option><option>UK</option><option>Finland</option><option>Norway</option><option>Sweden</option></select></div><div id="workBox" class="hidden"><label>Country - Work</label><select id="wcountry"><option>Canada only</option></select></div><button class="gold" onclick="doClientSignup()">Create Account & Get Client ID</button><p><a href="#" onclick="showLogin();return false">Already have account? Login</a></p></div>`)}
+function interestChange(){let v=document.getElementById('cinterest').value;document.getElementById('studyBox').classList.toggle('hidden',v!='Study'&&v!='Visit');document.getElementById('workBox').classList.toggle('hidden',v!='Work');}
+function doClientSignup(){let name=document.getElementById('cname').value,email=document.getElementById('cemail').value,pass=document.getElementById('cpass').value;if(!name||!email||!pass)return alert('Fill Name, Email, Password');let id='KP-CL-'+(1000+DB.clients.length+1);let interest=document.getElementById('cinterest').value;let country=interest=='Work'?'Canada':document.getElementById('ccountry').value;let level=interest=='Study'?document.getElementById('clevel').value:'-';let c={id,name,email,age:document.getElementById('cage').value,marital:document.getElementById('cmarital').value,address:document.getElementById('caddr').value,ghanaCard:document.getElementById('cghana').value,contact:document.getElementById('cphone').value,interest,level,country,status:'Application Fee',agentId:'',stageApp:'Application Fees: Pending',stageVisa:'Documentation: Not Started',appointments:[]};DB.clients.push(c);DB.users.push({name,email,pass,role:'Client',id});DB.notifications.push({to:id,text:'Welcome to Kratis Premium! Your Client ID is '+id,time:'Now'});save();alert('Success! Your Client ID is '+id);setUser({name,email,pass,role:'Client',id})}
+function agentRegister(){show(`<div class="card"><h2>Agent Registration Form</h2><label>Full Name</label><input id="aname"><label>Email</label><input id="aemail"><label>Password</label><input id="apass" type="password"><label>Age</label><input id="aage" type="number"><label>Marital Status</label><select id="amarital"><option>Single</option><option>Married</option><option>Divorced</option></select><label>Residential Address</label><input id="aaddr"><label>Ghana Card Number</label><input id="aghana"><label>Educational Qualification</label><input id="aedu" placeholder="e.g. BSc, HND"><label>Proof of Previous Work (Upload)</label><input type="file"><label>Contact Details</label><input id="aphone"><button class="gold" onclick="doAgentSignup()">Register & Get Agent ID</button></div>`)}
+function doAgentSignup(){let name=document.getElementById('aname').value,email=document.getElementById('aemail').value,pass=document.getElementById('apass').value;if(!name||!email||!pass)return alert('Fill Name, Email, Password');let id='KP-AG-'+(2000+DB.agents.length+1);let a={id,name,email,age:document.getElementById('aage').value,marital:document.getElementById('amarital').value,address:document.getElementById('aaddr').value,ghanaCard:document.getElementById('aghana').value,qualification:document.getElementById('aedu').value,contact:document.getElementById('aphone').value,approved:false,payment:{}};DB.agents.push(a);DB.users.push({name,email,pass,role:'Agent',id});save();alert('Success! Your Agent ID is '+id+'. Wait for CEO approval.');setUser({name,email,pass,role:'Agent',id})}
+function render(){if(!current)return home();if(current.role=='Client')return clientDash();if(current.role=='Agent')return agentDash();if(current.role=='CEO')return ceoDash()}
+function clientDash(){let c=DB.clients.find(x=>x.id==current.id)||DB.clients[0];let agent=DB.agents.find(x=>x.id==c.agentId);let notifs=DB.notifications.filter(n=>n.to==c.id);show(`<div class="topnav"><button class="active">Dashboard</button><button onclick="clientAppt()">My Appointment</button><button onclick="clientAgent()">My Agent</button><button onclick="clientSupport()">Support</button></div><div class="card"><div class="flex"><h2>Welcome, ${c.name}</h2><span class="badge green">${c.id}</span></div><p>${c.interest} - ${c.level} - ${c.country}</p><p><b>Client Status:</b> <span class="badge gold">${c.status}</span></p><div class="progress"><i style="width:${c.status=='Success'?100:c.status.includes('Waiting')?75:c.status.includes('Visa')?50:25}%"></i></div><div class="step"><b>1. Application Stage</b><br>${c.stageApp}</div><div class="step"><b>2. Visa Stage</b><br>${c.stageVisa}</div></div><div class="card"><h3>Assigned Agent</h3>${agent?`<b>${agent.name}</b> (${agent.id})<br>${agent.contact}<br><button onclick="openChat('${c.id}','${agent.id}')">Chat Agent</button> <button onclick="alert('Calling ${agent.name}... (In-site Call)')">Call Agent</button>`:`<p>⏳ Awaiting Agent Assignment</p><p>CEO will assign an agent to you soon.</p>`}</div><div class="card"><h3>🔔 Notifications</h3>${notifs.map(n=>`<p>• ${n.text} <small>${n.time}</small></p>`).join('')||'<p>No notifications yet</p>'}</div><div class="card"><h3>My Appointments</h3>${c.appointments.map(a=>`<p>📅 ${a.date} at ${a.time} - ${a.paid?'Paid ✅':'Pending'}</p>`).join('')||'<p>No appointment yet</p>'}<button onclick="clientAppt()">Book Appointment</button></div>`)}
+function clientAppt(){let c=DB.clients.find(x=>x.id==current.id);show(`<div class="card"><h2>My Appointment</h2><label>Select Date</label><input type="date" id="adate"><label>Select Time</label><select id="atime"><option>09:00</option><option>10:00</option><option>11:00</option><option>14:00</option><option>15:00</option></select><label>Payment Required - Choose Method</label><select id="apay"><option>MTN Mobile Money</option><option>AirtelTigo Cash</option><option>Telecel Cash</option><option>Bank Transfer</option></select><button class="gold" onclick="bookAppt()">Pay & Confirm Appointment</button><button onclick="render()">Back to Dashboard</button></div>`)}
+function bookAppt(){let c=DB.clients.find(x=>x.id==current.id);let d=document.getElementById('adate').value,t=document.getElementById('atime').value;if(!d)return alert('Pick a date');c.appointments.push({date:d,time:t,paid:true});DB.notifications.push({to:c.id,text:'Appointment confirmed for '+d+' at '+t,time:'Now'});save();alert('Appointment Confirmed! Notification sent.');render()}
+function clientAgent(){let c=DB.clients.find(x=>x.id==current.id);let a=DB.agents.find(x=>x.id==c.agentId);show(`<div class="card"><h2>My Agent</h2>${a?`<p><b>${a.name}</b><br>ID: ${a.id}<br>Qualification: ${a.qualification}<br>Contact: ${a.contact}</p><button onclick="openChat('${c.id}','${a.id}')">Chat / Call Agent</button>`:'<p>Awaiting Agent - No agent assigned yet</p>'}<br><br><button onclick="render()">Back</button></div>`)}
+function clientSupport(){show(`<div class="card"><h2>Client Support</h2><p>Issues with site or agent? Contact us:</p><button onclick="openChat('${current.id}','CEO')">Live Chat with Support</button><br><br><label>Contact Form</label><textarea id="sup" placeholder="Describe your issue"></textarea><button onclick="alert('Support ticket sent! CEO will reply.')">Send Contact Form</button><p>Email Support: support@kratispremium.com</p><button onclick="render()">Back</button></div>`)}
+function agentDash(){let a=DB.agents.find(x=>x.id==current.id);let my=DB.clients.filter(c=>c.agentId==a.id);let completed=my.filter(c=>c.status=='Success').length;show(`<div class="topnav"><button class="active">Dashboard</button><button onclick="agentPayment()">My Payments</button><button onclick="openChat('${a.id}','CEO')">Contact CEO</button></div><div class="card"><h2>Agent Dashboard - ${a.name}</h2><p>ID: ${a.id} | ${a.approved?'Approved ✅':'Pending CEO Approval ⏳'}</p><div class="row"><div class="stat"><b>${my.length}</b><small>Total Clients</small></div><div class="stat" style="background:#15803d"><b>${completed}</b><small>Completed</small></div></div></div><div class="card"><h3>My Clients</h3>${my.map(c=>`<div class="flex" style="padding:10px 0;border-bottom:1px solid #eee"><div><b>${c.name}</b><br><small>${c.id} • ${c.interest} - ${c.country} • ${c.status}</small></div><button style="width:auto" onclick="clientProfile('${c.id}')">Open</button></div>`).join('')||'<p>No clients assigned yet. CEO will assign.</p>'}<p><small>All Clients (CEO View):</small></p>${DB.clients.map(c=>`<p>${c.name} - ${c.status} - Agent: ${c.agentId||'None'} <button style="width:auto;padding:6px" onclick="clientProfile('${c.id}')">View</button></p>`).join('')}</div>`)}
+function clientProfile(id){let c=DB.clients.find(x=>x.id==id);show(`<div class="card"><h2>Client Profile - ${c.name}</h2><p>ID: ${c.id}<br>Age: ${c.age} | Marital: ${c.marital}<br>Address: ${c.address}<br>Ghana Card: ${c.ghanaCard}<br>Contact: ${c.contact}<br>Interest: ${c.interest} - ${c.level} - ${c.country}</p><p><b>Status:</b> ${c.status}</p><label>Update Status</label><select id="newStatus"><option>Application Fee</option><option>Visa Fee</option><option>Waiting for Visa Confirmation</option><option>Success</option><option>Unsuccessful</option></select><label>Application Stage Update</label><input id="appStage" value="${c.stageApp}"><label>Visa Stage Update</label><input id="visaStage" value="${c.stageVisa}"><button onclick="updateClient('${c.id}')">Save Progress</button><br><br><button onclick="openChat('${current.id}','${c.id}')">Live Chat with Client</button> <button onclick="alert('Starting in-site call with ${c.name}...')">Online Call</button><br><br><button onclick="render()">Back</button></div>`)}
+function updateClient(id){let c=DB.clients.find(x=>x.id==id);c.status=document.getElementById('newStatus').value;c.stageApp=document.getElementById('appStage').value;c.stageVisa=document.getElementById('visaStage').value;DB.notifications.push({to:c.id,text:'Your status updated to: '+c.status,time:'Now'});save();alert('Client progress updated + notification sent');render()}
+function agentPayment(){let a=DB.agents.find(x=>x.id==current.id);show(`<div class="card"><h2>Agent Payment Method</h2><label>Bank Account Number</label><input id="bank" value="${a.payment.bank||''}"><label>MTN Mobile Money Number</label><input id="mtn" value="${a.payment.mtn||''}"><label>AirtelTigo Cash Number</label><input id="airtel" value="${a.payment.airtel||''}"><label>Telecel (Vodafone) Cash Number</label><input id="telecel" value="${a.payment.telecel||''}"><button class="gold" onclick="savePay()">Save Payment Methods</button><button onclick="render()">Back</button></div>`)}
+function savePay(){let a=DB.agents.find(x=>x.id==current.id);a.payment={bank:document.getElementById('bank').value,mtn:document.getElementById('mtn').value,airtel:document.getElementById('airtel').value,telecel:document.getElementById('telecel').value};save();alert('Payment methods saved');render()}
+function ceoDash(){show(`<div class="card"><h2>CEO Dashboard - Manage All 👑</h2><div class="row"><div class="stat"><b>${DB.clients.length}</b><small>Total Clients</small></div><div class="stat" style="background:#15803d"><b>${DB.clients.filter(c=>c.status=='Success').length}</b><small>Completed</small></div><div class="stat" style="background:#b45309"><b>${DB.agents.length}</b><small>Agents</small></div></div></div><div class="card"><h3>All Clients - Assign Agent & Update Stage</h3>${DB.clients.map(c=>`<div style="border:1px solid #eee;padding:10px;border-radius:10px;margin:8px 0"><b>${c.name}</b> (${c.id}) - ${c.interest}/${c.country} - <b>${c.status}</b><br><label>Assign Agent</label><select id="assign-${c.id}"><option value="">-- No Agent --</option>${DB.agents.map(a=>`<option value="${a.id}" ${c.agentId==a.id?'selected':''}>${a.name} (${a.id})</option>`).join('')}</select><button onclick="assignAgent('${c.id}')">Assign</button> <button style="width:auto" onclick="clientProfile('${c.id}')">Update Progress</button></div>`).join('')}</div><div class="card"><h3>All Agents - Approve</h3>${DB.agents.map(a=>`<p><b>${a.name}</b> (${a.id}) - ${a.qualification} - ${a.approved?'Approved ✅':'Pending'} <button style="width:auto" onclick="approveAgent('${a.id}')">Approve</button><br>Payment: Bank ${a.payment.bank||'-'} | MTN ${a.payment.mtn||'-'}</p>`).join('')}</div><div class="card"><h3>Add New Client (CEO)</h3><button onclick="getStarted()">Add Client Manually</button></div>`)}
+function assignAgent(cid){let c=DB.clients.find(x=>x.id==cid);c.agentId=document.getElementById('assign-'+cid).value;DB.notifications.push({to:cid,text:'New agent assigned to you!',time:'Now'});save();alert('Agent assigned + client notified');render()}
+function approveAgent(aid){let a=DB.agents.find(x=>x.id==aid);a.approved=true;save();alert('Agent Approved');render()}
+function openChat(from,to){let msgs=DB.chats.filter(m=>(m.from==from&&m.to==to)||(m.from==to&&m.to==from));show(`<div class="card"><h3>Live Chat - ${to}</h3><div class="chatbox">${msgs.map(m=>`<div class="msg ${m.from==from?'me':''}">${m.text}</div>`).join('')||'<p>No messages yet</p>'}</div><input id="chatInput" placeholder="Type message..."><button onclick="sendChat('${from}','${to}')">Send</button><p><button onclick="alert('Starting Video / Voice Call...')">📞 Video / Voice Call</button> <button onclick="alert('Opening Email...')">📧 Email</button></p><button onclick="render()">Back</button></div>`)}
+function sendChat(from,to){let t=document.getElementById('chatInput').value;if(!t)return;DB.chats.push({from,to,text:t});save();openChat(from,to)}
+render();
+</script></body></html>
